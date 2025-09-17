@@ -1,0 +1,37 @@
+<link rel="stylesheet" href="estilo.css">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Lista de Tarefas</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div class="bg-slate-900 min-h-screen flex items-center justify-center font-sans p-4">
+    <div class="w-full max-w-lg bg-slate-800 rounded-2xl shadow-2xl p-8 transition-all">
+      <div class="flex items-center mb-6">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 256 256" class="text-sky-400 mr-3">
+          <path fill="currentColor" d="M228 128a12 12 0 0 1-12 12h-40v40a12 12 0 0 1-24 0v-40h-40a12 12 0 0 1 0-24h40V88a12 12 0 0 1 24 0v40h40a12 12 0 0 1 12 12m-86.2-74.55a12 12 0 0 0-15.6 0l-88 72A12 12 0 0 0 48 144h24v72a12 12 0 0 0 12 12h104a12 12 0 0 0 12-12v-41.35a12 12 0 0 0-12-12a11.91 11.91 0 0 0-8.48 3.51L128 216.33V176a12 12 0 0 0-12-12a11.92 11.92 0 0 0-11.4 8.24l-31.2 6.24A12 12 0 0 0 60.8 184l31.2-6.24l13.8 20.7a12 12 0 0 0 20.13-1.21l34.62-56.12A12 12 0 0 0 157.17 132l-34.62 56.12l-10.42-15.63a12 12 0 1 0-20.13 1.21L128 223.67l-51.7-77.55A12 12 0 0 0 64.9 132H48a12 12 0 0 0-9.8 18.55l88 72a12 12 0 0 0 15.6 0l88-72a12 12 0 0 0-9.8-18.55Z"/>
+        </svg>
+        <h1 class="text-3xl font-bold text-white">Minha Lista de Tarefas</h1>
+      </div>
+      <div class="flex gap-2 mb-6">
+        <input id="inputNovaTarefa" type="text" placeholder="O que precisa ser feito?" class="flex-grow bg-slate-900 text-white placeholder-slate-500 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-sky-500 transition-all">
+        <button id="btnAdicionar" class="bg-sky-500 text-white font-bold px-6 py-3 rounded-lg hover:bg-sky-600 active:scale-95 transition-all shadow-lg">Adicionar</button>
+      </div>
+      <div class="flex items-center justify-between mb-6 text-slate-400">
+        <span class="font-semibold" id="tarefasRestantes"></span>
+        <div class="flex gap-2">
+          <button id="btnTodas" class="hover:text-white transition-colors">Todas</button>
+          <button id="btnAtivas" class="hover:text-white transition-colors">Ativas</button>
+          <button id="btnCompletas" class="hover:text-white transition-colors">Completas</button>
+        </div>
+      </div>
+      <ul class="space-y-3" id="listaTarefas"></ul>
+      <p class="text-center text-slate-500 py-6" id="msgVazia" style="display:none;">Nenhuma tarefa por aqui. Adicione uma!</p>
+    </div>
+  </div>
+  <script src="../angular.js"></script>
+</body>
+</html>

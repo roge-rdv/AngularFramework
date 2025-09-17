@@ -1,0 +1,39 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0f172a;
+}
+.bg-slate-900 { background-color: #0f172a; }
+.bg-slate-800 { background-color: #1e293b; }
+.bg-slate-700 { background-color: #334155; }
+.text-white { color: #fff; }
+.text-sky-400 { color: #38bdf8; }
+.text-slate-500 { color: #64748b; }
+.rounded-2xl { border-radius: 1rem; }
+.rounded-lg { border-radius: 0.5rem; }
+.shadow-2xl { box-shadow: 0 10px 25px rgba(0,0,0,0.2); }
+.p-4 { padding: 1rem; }
+.p-8 { padding: 2rem; }
+.ml-4 { margin-left: 1rem; }
+.mb-6 { margin-bottom: 1.5rem; }
+.max-w-lg { max-width: 32rem; }
+.w-full { width: 100%; }
+.flex { display: flex; }
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+.font-bold { font-weight: bold; }
+.font-sans { font-family: 'Inter', sans-serif; }
+.text-3xl { font-size: 1.875rem; }
+.text-lg { font-size: 1.125rem; }
+.space-y-3 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.75rem; }
+.transition-all { transition: all 0.2s; }
+.hover\:bg-sky-600:hover { background-color: #0284c7; }
+.active\:scale-95:active { transform: scale(0.95); }
+.shadow-lg { box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+.bg-sky-500 { background-color: #0ea5e9; }
+.hover\:text-white:hover { color: #fff; }
+.hover\:text-red-500:hover { color: #ef4444; }
+.line-through { text-decoration: line-through; }
+.placeholder-slate-500::placeholder { color: #64748b; }
+.focus\:outline-none:focus { outline: none; }
+.focus\:ring-2:focus { box-shadow: 0 0 0 2px #38bdf8; }
+.focus\:ring-sky-500:focus { box-shadow: 0 0 0 2px #0ea5e9; }

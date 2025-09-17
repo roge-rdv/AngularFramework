@@ -1,0 +1,27 @@
+{
+  "name": "angular-tarefas",
+  "version": "1.0.0",
+  "description": "Projeto Angular para lista de tarefas com signals.",
+  "main": "angular.js",
+  "scripts": {
+    "start": "ng serve",
+    "build": "ng build",
+    "test": "ng test",
+    "lint": "ng lint"
+  },
+  "keywords": ["angular", "tarefas", "signals", "javascript"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@angular/core": "^17.0.0",
+    "@angular/common": "^17.0.0",
+    "@angular/platform-browser": "^17.0.0",
+    "@angular/platform-browser-dynamic": "^17.0.0",
+    "rxjs": "^7.8.0",
+    "zone.js": "^0.14.0"
+  },
+  "devDependencies": {
+    "@angular/cli": "^17.0.0",
+    "typescript": "^5.2.0"
+  }
+}

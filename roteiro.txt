@@ -1,0 +1,22 @@
+Pessoa 1 – Introdução: Nós vamos apresentar nosso projeto de Lista de Tarefas, que foi feito usando o Angular.
+A ideia principal é ajudar a organizar as tarefas do dia a dia, permitindo adicionar, marcar como concluída, filtrar e remover tarefas. E, para deixar mais divertido, tem uma mensagem de recompensa quando todas as tarefas são concluídas!
+
+Pessoa 2 – Vantagens do Angular Usar o Angular trouxe algumas vantagens pra gente.
+Primeiro, ele já vem com muita coisa pronta, como componentes e reatividade, o que facilita organizar o código.
+Além disso, tem bibliotecas como RxJS que ajudam a lidar com dados que mudam.
+E, como o Angular tem uma comunidade grande, sempre tem documentação e exemplos para ajudar.
+
+Pessoa 3 – Desvantagens do Angular Mas também encontramos algumas desvantagens.
+Como a gente nunca tinha mexido com Angular, achamos a curva de aprendizado bem alta.
+Às vezes parece que tem muita configuração e arquivos só pra fazer coisas simples.
+E, pra projetos pequenos, o Angular pode ser meio pesado, sendo que um JavaScript puro já resolveria.
+
+Pessoa 4 – Experiência com o Framework Falando da nossa experiência, no começo foi difícil entender como tudo se conecta: componentes, módulos, signals...
+A documentação ajudou, mas tivemos que pesquisar bastante exemplos e vídeos.
+Apesar disso, foi legal ver o resultado funcionando, principalmente a parte de filtrar tarefas e a mensagem de recompensa.
+A gente percebeu que, pra projetos grandes, o Angular é ótimo, mas pra coisas simples talvez seja melhor algo mais leve.
+
+Pessoa 5 – Resumo e Encerramento Resumindo, foi uma experiência nova e desafiadora, mas aprendemos bastante sobre frameworks modernos.
+O programa ficou funcional, bonito e até divertido!
+Se alguém quiser aprender Angular, a dica é começar com exemplos simples e ir evoluindo aos poucos.
+Obrigado pela atenção!
