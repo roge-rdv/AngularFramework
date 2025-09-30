@@ -24,6 +24,7 @@ Este projeto é uma lista de tarefas simples, inicialmente criada com Angular e 
     npm start
     ```
   - Acesse o endereço informado pelo Angular CLI (geralmente http://localhost:4200).
+  - Pelo VSCode: Só aperta o F5 dentro do index.html
 
 ## Estrutura dos Arquivos
 - `angular.js`: Lógica da aplicação em JavaScript puro.
