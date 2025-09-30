@@ -1,13 +1,13 @@
 {
   "name": "angular-tarefas",
   "version": "1.0.0",
-  "description": "Projeto Angular para lista de tarefas com signals.",
+  "description": "Projeto de lista de tarefas em JavaScript puro (convertido do Angular).",
   "main": "angular.js",
   "scripts": {
-    "start": "ng serve",
-    "build": "ng build",
-    "test": "ng test",
-    "lint": "ng lint"
+    "start": "echo 'Abra o arquivo style/index.html no seu navegador para testar o projeto!' && start style/index.html",
+    "serve": "python -m http.server 8080",
+    "build": "echo 'Projeto em JavaScript puro - não precisa de build'",
+    "test": "echo 'Abra style/index.html para testar manualmente'"
   },
   "keywords": ["angular", "tarefas", "signals", "javascript"],
   "author": "",
